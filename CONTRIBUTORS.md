@@ -2427,3 +2427,8 @@ Noida
 - Place: Natal, Brazil
 - Bio: Web developer PHP and Python
 - Github: [Ítalo Epifânio](https://github.com/itepifanio)
+
+#### Name: [Ming-Chi Kuo](https://github.com/mingchikuo)
+- Place: Taipei, Taiwan
+- Bio: Software Engineer / PM at TSMC. I build trading indicators, Python engines and AI tools.
+- GitHub: [mingchikuo](https://github.com/mingchikuo)
